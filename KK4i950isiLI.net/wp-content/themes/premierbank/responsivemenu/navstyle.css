@@ -1,0 +1,462 @@
+.animenu > ul:after {
+	content: "";
+	clear: both;
+}
+body {
+	-webkit-animation: bugfix infinite 1s;
+}
+ @-webkit-keyframes bugfix {
+ from {
+ padding: 0;
+}
+ to {
+ padding: 0;
+}
+}
+.nave_sec {
+	background: #00528a;
+	height: 58px;
+	margin-top: 25px;
+}
+.animenu {
+	font-family: "Open Sans", roboto;
+	color: #fff;
+	margin: 0 0 0 0;
+	z-index: 10;
+	position: relative;
+}
+.animenu * {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+.animenu ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	position: relative;
+}
+.animenu li {
+	position: relative;
+}
+.animenu li:hover > ul {
+	opacity: 1;
+	visibility: visible;
+	margin: 0;
+}
+.animenu li:hover > a {
+	color: #bad85d;
+}
+.animenu input[type=checkbox] {
+	position: absolute;
+	top: -9999px;
+	left: -9999px;
+}
+.animenu label {
+	display: none;
+	cursor: pointer;
+	user-select: none;
+}
+.animenu > ul {
+}
+.animenu > ul > li {
+	float: left;
+	list-style: none;
+}
+.animenu > ul > li a span {
+	background: url(../images/homeicon.png) no-repeat right center;
+	float: left;
+	width: 12px;
+	height: 20px;
+	margin-right: 10px;
+}
+.animenu > ul > li > a {
+	text-decoration: none;
+	font-family: "Open Sans", roboto;
+	font-size: 13px;
+	font-weight: 400;
+	color:#007DC6;
+	text-transform: uppercase;
+	display: block;
+	padding: 0.82em 0;
+	margin: 0 1.4em;
+	transition: all 0.35s ease 0s;
+	font-style: normal;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+.header.sticky .animenu > ul > li > a {
+	color: #000;
+}
+.animenu > ul > li > a.current, .animenu > ul > li.current-menu-item a, .animenu > ul > li:hover > a {
+	border-bottom: 1px solid #93c748;
+	border-radius:0;
+}
+.header.sticky .animenu > ul > li > a.current, .animenu > ul > li.current-menu-item > a {
+	color: #007DC6 !important;
+}
+.animenu > ul > li > a:hover {
+}
+.animenu > ul li:last-child {
+	padding-right: 0;
+	background-image: none;
+}
+.animenu > ul a {
+	color: #fff;
+	text-decoration: none;
+	font-size: 14PX;
+}
+.animenu > ul ul {
+	position: absolute;
+	top: 100%;
+	left: 0px;
+	z-index: 1;
+	opacity: 0;
+	visibility: hidden;
+	margin: 1em 0 0 0;
+	background-color: #3099d5;
+	-webkit-box-shadow: 1px 1px 3px 0px rgba(50, 50, 50, 0.5);
+	-moz-box-shadow: 1px 1px 3px 0px rgba(50, 50, 50, 0.5);
+	box-shadow: 1px 1px 3px 0px rgba(50, 50, 50, 0.5);
+	width: 210px;
+	z-index: 100;
+}
+.animenu > ul ul li {
+	display: block;
+	background: url(../images/sepratar.png/index.html) repeat-x left bottom;
+	width: 100%;
+}
+.animenu > ul ul li a {
+	font-size: 14px;
+	padding: 8px 0 8px 10px;
+	color: #fff;
+}
+.animenu > ul li.current_page_item ul li a {
+	border: none;
+	border-radius: 0;
+	color: #fff !important;
+	font-weight: normal;
+	font-family: roboto;
+}
+.animenu > ul li ul li.current-menu-item a:hover, .animenu > ul li ul li.current-menu-item a, .animenu > ul li ul li.current-menu-item > a:hover {
+	background-color: #fff;
+	color: #000 !important;
+	font-weight: normal;
+}
+.animenu > ul ul li:first-child > a {
+}
+.animenu > ul ul li:first-child > a:after {
+	content: '';
+	position: absolute;/*  left: 4em;
+  top: -12px;
+  border: 6px solid transparent;
+  border-bottom-color: inherit;*/
+}
+.animenu > ul ul li:last-child {
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+}
+.animenu > ul ul li:last-child > a {
+}
+.animenu > ul ul a {
+	padding: 1em;
+	display: block;
+}
+.animenu > ul ul a:hover {
+	background-color: #fff;
+	color: #000;
+}
+.animenu > ul ul ul {
+	left: 210px;
+	top: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+.animenu {
+	font-family: 'robotoblack';
+	margin: 0px 0 0 0;
+}
+.animenu > ul > li {
+	padding: 0px 0px 0px 0px;
+}
+.animenu > ul > li > a {
+	float: left;
+	padding: 16px 11px 16px 11px;
+	font-family: 'robotoblack';
+	font-size: 12px;
+	color: #fff;
+}
+.animenu > ul > li a span {
+	height: 17px;
+}
+.animenu > ul > li > a:hover, .animenu > ul > li > a.current {
+	background: #3099d5 url(../images/hoverarrow.png) no-repeat center bottom;
+}
+.animenu > ul > li a span {
+	margin-right: 8px;
+}
+}
+
+@media only screen and (max-width: 767px) and (min-width: 480px) {
+animenu {
+	font-family: 'robotoblack';
+	font-size: 13px;
+	color: #FFFFFF;
+	margin: 0 0 0 0;
+	width: 100%;
+}
+.animenu > ul > li > a {
+	float: left;
+	padding: 4px 10px 4px 10px;
+	text-transform: uppercase;
+	font-size: 14px;
+	margin-right: 1px;
+}
+.animenu > ul > li > a:hover, .animenu > ul > li > a.current {
+	background: #fff;
+	color: #000;
+	border-bottom: none;
+}
+.animenu > ul, .animenu > ul ul {
+	visibility: visible;
+	opacity: 1;
+	display: none;
+}
+.animenu input[type=checkbox]:checked ~ label, .animenu input[type=checkbox] ~ label:hover {
+	color: white;
+}
+.animenu label {
+	color: #fff;
+	position: relative;
+	display: block;
+	padding: 1em 1em;
+}
+.animenu label:before {
+	position: absolute;
+	right: 0.5em;
+	top: 6px;
+	content: "\2261";
+	font-size: 2em;
+}
+.animenu > ul ul {
+	position: relative;
+	border-color: #00a68e;
+	margin: 0.5em 0 !important;
+	padding: 0.25em;
+	background-color: #00528a;
+	background-image: none;
+}
+.animenu > ul ul:after {
+	content: '';
+	position: absolute;
+	left: 2em;
+	top: 25px;
+	border: 6px solid transparent;
+}
+.animenu > ul li {
+	display: block;
+	border: none;
+}
+.animenu > ul > li {
+	float: none;
+	border: 0;
+	background-color: #000;
+	background-image: none;
+	padding: 0 0 5px 0;
+}
+.animenu > ul > li > a {
+	float: none;
+	display: block;
+	padding: 8px 10px 8px 10px;
+	color: #fff;
+}
+.animenu > ul ul {
+	position: static;
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	-ms-border-radius: 0;
+	-o-border-radius: 0;
+	border-radius: 0;
+	background-color: #00467a;
+	background-image: none;
+	margin: 0;
+	-webkit-transition-property: none;
+	-moz-transition-property: none;
+	-o-transition-property: none;
+	transition-property: none;
+	width: 100%;
+}
+.animenu > ul ul li:first-child > a {
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	-ms-border-radius: 0;
+	-o-border-radius: 0;
+	border-radius: 0;
+}
+.animenu > ul ul li:first-child > a:after {
+	content: none;
+}
+.animenu > ul ul li:last-child > a {
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	-ms-border-radius: 0;
+	-o-border-radius: 0;
+	border-radius: 0;
+}
+.animenu > ul ul a {
+	padding-left: 2em;
+	display: block;
+	width: auto;
+}
+.animenu input[type=checkbox]:checked ~ ul {
+	display: block;
+}
+.animenu input[type=checkbox]:checked ~ ul ul {
+	display: block;
+}
+}
+
+@media (max-width: 479px) {
+animenu {
+	font-family: 'robotoblack';
+	font-size: 13px;
+	color: #FFFFFF;
+	margin: 0 0 0 0;
+	width: 100%;
+}
+.animenu > ul > li > a {
+	float: left;
+	padding: 4px 10px 4px 10px;
+	text-transform: uppercase;
+	font-size: 14px;
+	margin-right: 1px;
+	text-decoration: none;
+}
+.animenu > ul > li > a:hover, .animenu > ul > li > a.current {
+	background: #fff;
+	color: #3099d5;
+	border: none;
+}
+.animenu > ul, .animenu > ul ul {
+	visibility: visible;
+	opacity: 1;
+	display: none;
+}
+.animenu input[type=checkbox]:checked ~ label, .animenu input[type=checkbox] ~ label:hover {
+	color: white;
+}
+.animenu label {
+	color: #fff;
+	position: relative;
+	display: block;
+	padding: 1em 1em;
+}
+.animenu label:before {
+	position: absolute;
+	right: 0.5em;
+	top: 6px;
+	content: "\2261";
+	font-size: 2em;
+}
+.animenu > ul ul {
+	position: relative;
+	border-color: #00a68e;
+	padding: 0.25em;
+	background-color: #00528a;
+	background-image: none;
+}
+.animenu > ul ul:after {
+	content: '';
+	position: absolute;
+	left: 2em;
+	top: 25px;
+	border: 6px solid transparent;
+}
+.animenu > ul li {
+	display: block;
+	border: none;
+}
+.animenu > ul > li {
+	float: none;
+	border: none;
+	background-color: #000;
+	background-image: none;
+	padding: 0 0 0px 0;
+}
+.animenu > ul > li > a {
+	float: none;
+	display: block;
+	padding: 8px 10px 8px 10px;
+	color: #fff;
+}
+.animenu > ul ul {
+	position: static;
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	-ms-border-radius: 0;
+	-o-border-radius: 0;
+	border-radius: 0;
+	background-color: #3099d5;
+	background-image: none;
+	margin: 0;
+	-webkit-transition-property: none;
+	-moz-transition-property: none;
+	-o-transition-property: none;
+	transition-property: none;
+	width: 100%;
+}
+.animenu > ul ul li:first-child > a {
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	-ms-border-radius: 0;
+	-o-border-radius: 0;
+	border-radius: 0;
+}
+.animenu > ul ul li:first-child > a:after {
+	content: none;
+}
+.animenu > ul ul li:last-child > a {
+	-webkit-border-radius: 0;
+	-moz-border-radius: 0;
+	-ms-border-radius: 0;
+	-o-border-radius: 0;
+	border-radius: 0;
+}
+.animenu > ul ul a {
+	padding-left: 2em;
+	display: block;
+	width: auto;
+}
+.animenu input[type=checkbox]:checked ~ ul {
+	display: block;
+}
+.animenu input[type=checkbox]:checked ~ ul ul {
+	display: block;
+}
+}
+.nav-list-last {
+/*margin-left: 180px;
+	position: absolute !important;
+	float: none !important;
+	right: 0;
+	border:none !important;*/
+}
+.stuck .nav-list-last {
+	margin-left: 450px;
+	width: 121px;
+}
+.stuck .nav-list-last a {
+	background-position: right 10px center;
+	padding-right: 50px !important;
+}
+dropdown-menu .nav-list-last a.more-details {
+	background-color: transparent;
+	background-image: none;
+}
+.animenu i {
+	color: #fff;
+}
+.navbar-default {
+	background-color: transparent;
+}

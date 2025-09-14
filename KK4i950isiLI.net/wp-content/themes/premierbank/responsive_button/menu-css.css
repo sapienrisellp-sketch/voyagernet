@@ -1,0 +1,225 @@
+/* Clearfix */
+
+
+
+.clearfix:before, .clearfix:after {
+	content: " ";
+	display: table;
+}
+.clearfix:after {
+	clear: both;
+}
+.clearfix {
+ *zoom: 1;
+}
+/* Basic Styles */
+
+
+
+
+
+
+
+#nav {
+	width: 100%;
+	background: none;
+	font-family: 'robotoregular';
+	font-size: 16px;
+	font-weight: normal;
+	border-bottom: none;
+	float: left;
+	color: #727272;
+	padding-top:5px;
+}
+#nav ul {
+	padding: 0;
+	width: auto;
+}
+#nav li {
+	position: relative;
+	display: inline;
+	float: left;
+	background: url(../images/li_bg.png/index.html) no-repeat right top;
+}
+#nav li.last {
+	background: none;
+}
+#nav a {
+	font-size: 13px;
+	color: #737373;
+	font-family: 'robotoregular';
+	padding: 0;
+	margin: 0;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#nav a.first_child_one {
+	margin-left: 0px;
+}
+#nav a.last_child_two {
+	margin-right: 0px;
+}
+#nav li a {
+	box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	-webkit-box-sizing: border-box;
+}
+#nav li:last-child a {
+	border-right: 0;
+}
+#nav a:hover, #nav a:active {
+	color: #00467a;
+}
+#nav a#pull1 {
+	display: none;
+}
+#nav li ul {
+	display: none;
+	position: absolute;
+	width: 200px;
+	left: 0px;
+	background: #fff;
+}
+#nav li:hover ul {
+	display: block;
+}
+#nav li ul li {
+	padding: 10px;
+	width: 100%;
+}
+
+/*Styles for screen 600px and lower*/
+
+
+
+@media screen and (max-width: 640px) {
+#nav {
+	height: auto;
+}
+#nav ul {
+	width: 100%;
+	display: block;
+	height: auto;
+}
+#nav li {
+	width: 100%;
+	float: left;
+	position: relative;
+}
+#nav li a {
+	color: #fff;
+	-moz-transition: all 0.65s ease-out 0s;
+	-webkit-transition: all 0.65s ease-out 0s;
+}
+#nav li a:hover {
+	color: #93c748;
+}
+#nav a {
+	text-align: left;
+	width: 100%;
+}
+}
+
+/*Styles for screen 515px and lower*/
+
+
+
+@media only screen and (max-width : 767px) {
+#nav {
+	float: left;
+	background: #00467a;
+	position: absolute;
+	z-index: 10000;
+}
+#nav ul {
+	display: none;
+	height: auto;
+}
+#nav a#pull1 {
+	display: block;
+	background-color: #283744;
+	width: 100%;
+	position: relative;
+}
+#nav a#pull1:after {
+	content: "";
+	background: url(nav-icon.png) no-repeat;
+	width: 30px;
+	height: 30px;
+	display: inline-block;
+	position: absolute;
+	right: 15px;
+	top: 10px;
+}
+#nav li {
+	display: block;
+	float: none;
+	display: inline-block;
+	width: 100%;
+}
+#nav li ul {
+	width: 100%;
+	position: inherit;
+	margin-right: 10px;
+	top: 8px;
+}
+#nav li ul li a {
+	color: #666;
+}
+}
+
+/*Smartphone*/
+
+
+
+@media only screen and (max-width : 320px) {
+#nav li {
+	display: block;
+	float: none;
+	display: inline-block;
+	width: 100%;
+}
+#nav li a {
+	color: #fff;
+	text-decoration: none;
+	-moz-transition: all 0.65s ease-out 0s;
+	-webkit-transition: all 0.65s ease-out 0s;
+}
+#nav li a:hover {
+	color: #93c748;
+}
+#nav li ul {
+	width: 100%;
+	position: inherit;
+	margin-right: 10px;
+	top: 8px;
+}
+#nav li ul li {
+}
+#nav li ul li a {
+	color: #666;
+}
+}
+.login-menu {
+	margin-bottom: 30px;
+	margin-right: 26px;
+	float: right;
+}
+.login-menu > li {
+	text-transform: uppercase;
+	font-size: 22px;
+	float: left;
+}
+.login-menu > li span {
+	display: inline-block;
+	padding-right: 8px;
+}
+.login-menu > li > a {
+	color: #737373;
+}
+.bold-font {
+	font-weight: 700 !important;
+}
+.color-blue {
+	color: #007dc6 !important;
+}
